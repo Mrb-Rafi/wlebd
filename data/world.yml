@@ -1,0 +1,43 @@
+# International Wiki Loves Earth prizes won by entries from Bangladesh in 2024,
+# the edition Project Korikath organised. Source: Commons:Wiki Loves Earth 2024/Winners,
+# cross-checked against "Images from Wiki Loves Earth 2024 in Bangladesh".
+# rank: place in the international top list; 0 for a special nomination with no rank.
+# featured: true puts the entry first in the slider and in the spotlight.
+
+# Countries: country categories under "Images from Wiki Loves Earth 2024" with at
+# least one file, counting the UK once (Wales, Scotland, Northern Ireland) and leaving
+# out "an unknown country", sub-regions and round categories. Entries: files in those
+# categories. Bangladesh's rank among them: 8th.
+seasons:
+  2024: {countries: 55, entries: 81571, bangladesh: 2598, rank: 8}
+
+media:
+  - year: 2024
+    file: Pheasant-tailed jacana in flower.jpg
+    title: Pheasant-tailed jacana in flower
+    author: Anissheikh2647
+    award: 5th in the world, macro and close-up
+    rank: 5
+    featured: true
+  - year: 2024
+    file: River is dying.jpg
+    title: River is dying
+    author: Asker Ibne Firoz
+    award: World winner, Human Rights and Environment
+    rank: 0
+    featured: true
+  - year: 2024
+    file: Lineated barbet as caring parent.jpg
+    title: Lineated barbet as caring parent
+    author: Asker Ibne Firoz
+    award: 9th in the world, macro and close-up
+    rank: 9
+  - year: 2024
+    file: A dying river.jpg
+    title: A dying river
+    author: Asker Ibne Firoz
+    award: World winner, Human Rights and Environment
+    rank: 0
+
+people: []
+mentions: []
