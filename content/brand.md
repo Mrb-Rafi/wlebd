@@ -7,7 +7,7 @@ hero_img_alt: Wiki Loves Earth Bangladesh
 
 *our brand*
 
-# Designed in 2025, designed for _every year_
+# A brand for _every year_
 
 Every brand starts somewhere. Ours started under a tree in the Philippines. This is the story of how one sketch grew into the look of Wiki Loves Earth Bangladesh.
 
