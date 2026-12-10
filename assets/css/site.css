@@ -56,6 +56,10 @@ em { font-style: italic; }
 .hero::before { left: 0; width: min(330px, 34vw); aspect-ratio: 720 / 240; background-image: url(/assets/img/art/hills-left.svg); background-position: left bottom; }
 .hero::after { right: 0; width: min(250px, 24vw); aspect-ratio: 660 / 310; background-image: url(/assets/img/art/trees-right.svg); background-position: right bottom; }
 .hero .container { position: relative; z-index: 1; }
+/* page heroes fill the first screen under the header, content centred; on phones they take their natural height */
+.hero:not(.hero-home) { min-height: calc(100svh - 93px); display: flex; flex-direction: column; justify-content: center; }
+.hero:not(.hero-home) > .container { width: 100%; }
+@media (max-width: 760px) { .hero:not(.hero-home) { min-height: 0; display: block; } }
 .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
 .hero-text > p:not(.eyebrow) { font-size: clamp(16px, 2.4vh, 19px); }
 .hero-logo { width: 100%; max-width: 220px; max-height: 46svh; margin: 0 auto; }
